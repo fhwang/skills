@@ -52,6 +52,9 @@ the words it saves.
 Don't write to persuade. Cut sentences whose job is to make a problem
 sound alarming or a choice look obvious: "a false drop to zero",
 "nothing would ever flag it", "we'll never have to announce it".
+Don't add bullets or clauses to look thorough, and write "minimum"
+or "baseline", not "floor" (both from the author's own edits,
+December 2026).
 
 Text the user reads during a live call, such as a call brief, is short
 lines to glance at between answers. A question the user will ask stays

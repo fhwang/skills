@@ -1,5 +1,6 @@
 [
  {"pattern": "load-bearing", "from": "round 4b, judge's note: \"Classic LLM junk\""},
+ {"pattern": "\\bfloors?\\b", "from": "author's edit, December 2026: \"floor\" for a minimum is \"a really rough claudism\"; write \"minimum\" or \"baseline\""},
  {"pattern": "\\bgains? (a|an|one|two|three|\\d+) ", "from": "round 1, judge's note: \"gains a third ground\" is indirect"},
  {"pattern": "\\bgrounds?\\b", "from": "round 1, judge's note: \"ground\" for a reason"},
  {"pattern": "\\broles?\\b", "from": "round 1, judge's note: dev, staging, and prod as \"roles\""},
