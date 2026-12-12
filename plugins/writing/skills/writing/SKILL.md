@@ -47,7 +47,10 @@ topic per paragraph.
 Name things in full: "the Release workflow", not "Release"; "this PR
 adds", not "this adds"; "whether the workspace is paid or free", not
 "whether it pays". Shorthand the reader has to decode costs more than
-the words it saves.
+the words it saves. Labels coined while working, such as rule codes
+("C2"), option letters and check IDs, stay out of text for a reader,
+and each thing keeps one name throughout (from the author's
+corrections, December 2026).
 
 Don't write to persuade. Cut sentences whose job is to make a problem
 sound alarming or a choice look obvious: "a false drop to zero",
