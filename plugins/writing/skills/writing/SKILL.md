@@ -24,6 +24,16 @@ of changes, the first line says in one sentence why the work exists,
 even when the text links an issue that explains it. A link is not
 context.
 
+## Messages
+
+In an email or Slack message to a person, the first sentence says why
+you're writing, in words you would say aloud: "I'm writing to let you
+know that…", "I'm following up on our call yesterday.", "I wanted to
+give you a heads up". The setup from Order comes after. End with a
+line that offers help: "Let me know if you have any questions", "just
+reply here and I can help". Write links in full, with `https://`.
+(From the author's own edits, December 2026.)
+
 ## Scannable structure
 
 The first sentence of each section states the finding, the decision,
